@@ -1,0 +1,11 @@
+pdfkit
+PyPDF2
+azure-ai-formrecognizer
+azure-ai-documentintelligence
+azure-ai-projects
+azure-identity
+pandas
+openai
+anthropic
+python-dotenv
+
